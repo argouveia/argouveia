@@ -8,9 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Madeira-Portugal-21437A?style=flat-square&logo=googlemaps&logoColor=F2C55C&labelColor=0A0F1B" alt="Madeira, Portugal"/>
-<img src="https://img.shields.io/badge/NOVA_FCT-Computer_Engineering-21437A?style=flat-square&logo=academia&logoColor=F2C55C&labelColor=0A0F1B" alt="NOVA FCT, Computer Engineering"/>
-<img src="https://img.shields.io/badge/IDE-IntelliJ_IDEA-21437A?style=flat-square&logo=intellijidea&logoColor=F2C55C&labelColor=0A0F1B" alt="IntelliJ IDEA"/>
+<img src="assets/badges.svg" alt="Madeira, Portugal · NOVA FCT, Computer Engineering · IDE: IntelliJ IDEA and VS Code"/>
 
 <br/><br/>
 <img src="assets/divider.svg" alt="" width="70%"/>
@@ -34,7 +32,7 @@ I'm improving my technical skills through university and personal projects.
 
 <h2>Tech stack</h2>
 
-<img src="https://skillicons.dev/icons?i=java,c,python,git,github,idea&theme=dark&perline=6" alt="Java, C, Python, Git, GitHub, IntelliJ IDEA"/>
+<img src="assets/stack.svg" alt="Languages: Java, C, Python, Assembly (basics). Tools: VS Code, IntelliJ IDEA, WSL, Git, GitHub" width="860"/>
 
 <br/><br/>
 <img src="assets/divider.svg" alt="" width="70%"/>
@@ -54,7 +52,9 @@ I'm improving my technical skills through university and personal projects.
 
 <br/>
 
-<img src="assets/snake.svg" alt="An animated snake playing by itself" width="860"/>
+<a href="https://argouveia.github.io/argouveia/snake/"><img src="assets/snake.svg" alt="Snake game: click to play" width="860"/></a>
+
+<sub>Click the board to play it for real. Arrow keys on desktop, swipe on mobile.</sub>
 
 <br/><br/>
 
