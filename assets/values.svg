@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-labelledby="t d">
+  <title id="t">Curious, analytical, persistent</title>
+  <desc id="d">Curious: if I don't know something, I research it until I do. Analytical: I break hard problems into small, solvable steps. Persistent: I take on challenges and keep learning from them.</desc>
+  
+  <g transform="translate(0,0)">
+    <rect x="0.5" y="0.5" width="269" height="171" rx="14" fill="#0A0F1B" stroke="#1B253B"/>
+    <rect x="24" y="0" width="222" height="2" rx="1" fill="#78AFFF" opacity="0.9"/>
+    <g transform="translate(26,28)" fill="none" stroke="#78AFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7"/><path d="M14.5 14.5 L21 21"/></g>
+    <text x="246" y="46" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#66789C">// curious</text>
+    <text x="26" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#D8E1F0">Curious</text>
+    <text x="26" y="121" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">If I don't know something,</text>
+    <text x="26" y="142" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">I research it until I do.</text>
+  </g>
+  <g transform="translate(295,0)">
+    <rect x="0.5" y="0.5" width="269" height="171" rx="14" fill="#0A0F1B" stroke="#1B253B"/>
+    <rect x="24" y="0" width="222" height="2" rx="1" fill="#FFE08A" opacity="0.9"/>
+    <g transform="translate(26,28)" fill="none" stroke="#FFE08A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 21 H8 V14 H15 V7 H22 V1"/></g>
+    <text x="246" y="46" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#66789C">// analytical</text>
+    <text x="26" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#D8E1F0">Analytical</text>
+    <text x="26" y="121" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">I break hard problems into</text>
+    <text x="26" y="142" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">small, solvable steps.</text>
+  </g>
+  <g transform="translate(590,0)">
+    <rect x="0.5" y="0.5" width="269" height="171" rx="14" fill="#0A0F1B" stroke="#1B253B"/>
+    <rect x="24" y="0" width="222" height="2" rx="1" fill="#2FF2CE" opacity="0.9"/>
+    <g transform="translate(26,28)" fill="none" stroke="#2FF2CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21 L10 6 L15 14 L18 10 L24 21 Z"/></g>
+    <text x="246" y="46" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#66789C">// persistent</text>
+    <text x="26" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#D8E1F0">Persistent</text>
+    <text x="26" y="121" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">I take on challenges and</text>
+    <text x="26" y="142" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#8391B3">keep learning from them.</text>
+  </g>
+</svg>

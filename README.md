@@ -1,24 +1,86 @@
-# 💫 About Me:
-I'm an 18-year-old Computer Engineering student at NOVA FCT, originally from Madeira, Portugal.<br>I'm a curious, analytical, and persistent person who enjoys solving problems, learning new things, and taking on challenges. I believe that if I don't know something, I can always research it and work towards understanding it.<br><br>💻 Programming in Java, C, and Python<br><br>📚 Improving my technical skills through university and personal learning<br><br>🎯 Interested in continuous learning and personal growth
+<div align="center">
 
+<img src="assets/banner.svg" alt="Artur Gouveia — Computer Engineering student at NOVA FCT, from Madeira, Portugal" width="100%"/>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/56MYZfFPB) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/o.artur._.23) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aro.gouveia@gmail.com) 
+<a href="https://github.com/argouveia">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=78AFFF&center=true&vCenter=true&width=700&height=44&lines=Hello%2C+world!+I'm+Artur;Computer+Engineering+%40+NOVA+FCT;Java+%C2%B7+C+%C2%B7+Python;If+I+don't+know+it%2C+I+research+it." alt="Typing animation: Hello, world! I'm Artur · Computer Engineering @ NOVA FCT · Java · C · Python" />
+</a>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=argouveia&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=argouveia&theme=blue-green&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=argouveia&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=argouveia&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
+<img src="https://img.shields.io/badge/Madeira-Portugal-21437A?style=flat-square&logo=googlemaps&logoColor=F2C55C&labelColor=0A0F1B" alt="Madeira, Portugal"/>
+<img src="https://img.shields.io/badge/NOVA_FCT-Computer_Engineering-21437A?style=flat-square&logo=academia&logoColor=F2C55C&labelColor=0A0F1B" alt="NOVA FCT, Computer Engineering"/>
+<img src="https://img.shields.io/badge/IDE-IntelliJ_IDEA-21437A?style=flat-square&logo=intellijidea&logoColor=F2C55C&labelColor=0A0F1B" alt="IntelliJ IDEA"/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+<br/><br/>
+<img src="assets/divider.svg" alt="" width="70%"/>
 
----
-[![](https://komarev.com/ghpvc/?username=argouveia&icon=5&color=1)](https://visitcount.itsvg.in)
+<h2>About</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/about.svg" alt="Artur.java — a class describing Artur Gouveia: Computer Engineering student at NOVA FCT, from Madeira, Portugal, working with Java, C and Python" width="860"/>
+
+<br/><br/>
+
+I'm an 18-year-old Computer Engineering student who enjoys solving problems,<br/>
+learning new things and taking on challenges.<br/>
+I'm improving my technical skills through university and personal projects.
+
+<br/>
+
+<img src="assets/values.svg" alt="Curious, analytical, persistent" width="860"/>
+
+<br/><br/>
+<img src="assets/divider.svg" alt="" width="70%"/>
+
+<h2>Tech stack</h2>
+
+<img src="https://skillicons.dev/icons?i=java,c,python,git,github,idea&theme=dark&perline=6" alt="Java, C, Python, Git, GitHub, IntelliJ IDEA"/>
+
+<br/><br/>
+<img src="assets/divider.svg" alt="" width="70%"/>
+
+<h2>Let's connect</h2>
+
+<a href="mailto:aro.gouveia@gmail.com"><img src="https://img.shields.io/badge/Email-aro.gouveia%40gmail.com-21437A?style=for-the-badge&logo=gmail&logoColor=F2C55C&labelColor=0A0F1B" alt="Email"/></a>
+<a href="https://discord.gg/56MYZfFPB"><img src="https://img.shields.io/badge/Discord-Join_me-21437A?style=for-the-badge&logo=discord&logoColor=F2C55C&labelColor=0A0F1B" alt="Discord"/></a>
+<a href="https://instagram.com/o.artur._.23"><img src="https://img.shields.io/badge/Instagram-%40o.artur._.23-21437A?style=for-the-badge&logo=instagram&logoColor=F2C55C&labelColor=0A0F1B" alt="Instagram"/></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=argouveia&label=Profile+views&color=21437A&style=flat-square" alt="Profile views"/>
+
+<br/><br/>
+<img src="assets/divider.svg" alt="" width="70%"/>
+
+<br/>
+
+<img src="assets/snake.svg" alt="An animated snake playing by itself" width="860"/>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="while (!understood(topic)) research(topic);" width="100%"/>
+
+</div>
+
+<!--
+═══════════════════════════════════════════════════════════════════
+OPTIONAL SECTIONS — move a block above the "Let's connect" divider
+and delete the comment markers when you want to use it.
+═══════════════════════════════════════════════════════════════════
+
+[ Featured projects ]  (replace REPO-NAME with your repositories)
+
+<div align="center">
+<h2>Featured projects</h2>
+<a href="https://github.com/argouveia/REPO-NAME"><img src="https://github-readme-stats.shion.dev/api/pin/?username=argouveia&repo=REPO-NAME&bg_color=030509&border_color=1B253B&title_color=78AFFF&text_color=D8E1F0&icon_color=F2C55C&border_radius=12" alt="REPO-NAME"/></a>
+<a href="https://github.com/argouveia/REPO-NAME-2"><img src="https://github-readme-stats.shion.dev/api/pin/?username=argouveia&repo=REPO-NAME-2&bg_color=030509&border_color=1B253B&title_color=78AFFF&text_color=D8E1F0&icon_color=F2C55C&border_radius=12" alt="REPO-NAME-2"/></a>
+</div>
+
+[ GitHub stats ]  (only worth it once your public activity grows)
+
+<div align="center">
+<h2>GitHub in numbers</h2>
+<img height="190" src="https://github-readme-stats.shion.dev/api?username=argouveia&show_icons=true&include_all_commits=true&rank_icon=github&border_radius=12&bg_color=030509&border_color=1B253B&title_color=78AFFF&text_color=D8E1F0&icon_color=F2C55C&ring_color=3D8BFF" alt="GitHub stats"/>
+<img height="190" src="https://github-readme-stats.shion.dev/api/top-langs/?username=argouveia&layout=compact&border_radius=12&bg_color=030509&border_color=1B253B&title_color=78AFFF&text_color=D8E1F0" alt="Most used languages"/>
+</div>
+-->
